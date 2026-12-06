@@ -13,6 +13,16 @@ Both fonts are all-caps designs: lowercase and uppercase keys show the same lett
 
 ![Laviacio characters](documentation/laviacio-specimen-2.png)
 
+## About Reig Productions
+
+Laviacio is part of a project by **Reig Productions** to rescue lettering from Spanish graphic history.
+
+> Hay letras que el tiempo está apagando. Viven en carteles antiguos, en fachadas de comercios que ya no abren y en papeles amarillentos que nadie guarda. Alguien las trazó a mano un día, y su nombre se ha perdido con ellas.
+>
+> Yo las rescato y les devuelvo la vida, para que sigan hablando cuando ya no quede el papel que las sostiene. Cada fuente de este perfil es un pedazo de la historia gráfica española que vuelve a escribirse.
+
+*Some letters are fading with time. They live on old posters, on the fronts of shops that no longer open, and on yellowed papers that nobody keeps. Someone drew them by hand one day, and their name has been lost with them. I rescue them and bring them back to life, so they keep speaking when the paper that holds them is gone. Each font is a piece of Spanish graphic history, written again.*
+
 ## Building
 
 Fonts are built from the UFO sources in `sources/` with [gftools builder](https://github.com/googlefonts/gftools):
