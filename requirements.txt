@@ -1,0 +1,3 @@
+gftools[qa]
+fontmake
+fontbakery[googlefonts]

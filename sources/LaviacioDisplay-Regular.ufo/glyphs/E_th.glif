@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="710"/>
+  <unicode hex="00D0"/>
+  <unicode hex="00F0"/>
+  <anchor x="308" y="700" name="Anchor-0"/>
+  <anchor x="308" y="0" name="Anchor-1"/>
+  <anchor x="665" y="0" name="Anchor-2"/>
+  <outline>
+    <contour>
+      <point x="105" y="0" type="line"/>
+      <point x="315" y="0" type="line" smooth="yes"/>
+      <point x="508" y="0"/>
+      <point x="665" y="157"/>
+      <point x="665" y="350" type="curve" smooth="yes"/>
+      <point x="665" y="543"/>
+      <point x="508" y="700"/>
+      <point x="315" y="700" type="curve" smooth="yes"/>
+      <point x="105" y="700" type="line"/>
+      <point x="105" y="395" type="line"/>
+      <point x="45" y="395" type="line"/>
+      <point x="45" y="305" type="line"/>
+      <point x="105" y="305" type="line"/>
+    </contour>
+    <contour>
+      <point x="250" y="555" type="line"/>
+      <point x="315" y="555" type="line" smooth="yes"/>
+      <point x="428" y="555"/>
+      <point x="520" y="463"/>
+      <point x="520" y="350" type="curve" smooth="yes"/>
+      <point x="520" y="237"/>
+      <point x="428" y="145"/>
+      <point x="315" y="145" type="curve" smooth="yes"/>
+      <point x="250" y="145" type="line"/>
+      <point x="250" y="305" type="line"/>
+      <point x="340" y="305" type="line"/>
+      <point x="340" y="395" type="line"/>
+      <point x="250" y="395" type="line"/>
+    </contour>
+  </outline>
+</glyph>

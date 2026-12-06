@@ -1,0 +1,8 @@
+sources:
+  - LaviacioText-Regular.ufo
+familyName: "Laviacio Text"
+buildVariable: false
+buildStatic: true
+buildOTF: true
+autohintTTF: true
+flattenComponents: true

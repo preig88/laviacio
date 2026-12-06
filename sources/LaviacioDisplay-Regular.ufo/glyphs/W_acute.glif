@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wacute" format="2">
+  <advance width="961"/>
+  <unicode hex="1E82"/>
+  <unicode hex="1E83"/>
+  <outline>
+    <contour>
+      <point x="313" y="349" type="line"/>
+      <point x="186" y="679" type="line"/>
+      <point x="45" y="657" type="line"/>
+      <point x="298" y="0" type="line"/>
+      <point x="480" y="382" type="line"/>
+      <point x="663" y="0" type="line"/>
+      <point x="916" y="657" type="line"/>
+      <point x="775" y="679" type="line"/>
+      <point x="648" y="349" type="line"/>
+      <point x="480" y="700" type="line"/>
+    </contour>
+    <contour>
+      <point x="478" y="957" type="line"/>
+      <point x="433" y="745" type="line"/>
+      <point x="558" y="894" type="line"/>
+    </contour>
+  </outline>
+</glyph>

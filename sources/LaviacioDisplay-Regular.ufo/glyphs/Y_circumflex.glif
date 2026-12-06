@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ycircumflex" format="2">
+  <advance width="673"/>
+  <unicode hex="0176"/>
+  <unicode hex="0177"/>
+  <outline>
+    <contour>
+      <point x="264" y="0" type="line"/>
+      <point x="409" y="0" type="line"/>
+      <point x="409" y="309" type="line"/>
+      <point x="628" y="637" type="line"/>
+      <point x="495" y="700" type="line"/>
+      <point x="336" y="462" type="line"/>
+      <point x="178" y="700" type="line"/>
+      <point x="45" y="637" type="line"/>
+      <point x="264" y="309" type="line"/>
+    </contour>
+    <contour>
+      <point x="336" y="994" type="line"/>
+      <point x="201" y="774" type="line"/>
+      <point x="248" y="745" type="line"/>
+      <point x="267" y="745" type="line"/>
+      <point x="336" y="856" type="line"/>
+      <point x="405" y="745" type="line"/>
+      <point x="425" y="745" type="line"/>
+      <point x="472" y="774" type="line"/>
+    </contour>
+  </outline>
+</glyph>

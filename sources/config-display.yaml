@@ -1,0 +1,8 @@
+sources:
+  - LaviacioDisplay-Regular.ufo
+familyName: "Laviacio Display"
+buildVariable: false
+buildStatic: true
+buildOTF: true
+autohintTTF: true
+flattenComponents: true

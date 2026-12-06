@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caron" format="2">
+  <advance width="361"/>
+  <unicode hex="02C7"/>
+  <anchor x="181" y="935" name="Anchor-0"/>
+  <anchor x="181" y="0" name="Anchor-1"/>
+  <anchor x="316" y="0" name="Anchor-2"/>
+  <outline>
+    <contour>
+      <point x="181" y="686" type="line"/>
+      <point x="316" y="906" type="line"/>
+      <point x="269" y="935" type="line"/>
+      <point x="249" y="935" type="line"/>
+      <point x="181" y="824" type="line"/>
+      <point x="112" y="935" type="line"/>
+      <point x="92" y="935" type="line"/>
+      <point x="45" y="906" type="line"/>
+    </contour>
+  </outline>
+</glyph>
