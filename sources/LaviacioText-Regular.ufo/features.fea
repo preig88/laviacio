@@ -27,7 +27,7 @@ feature mark {
   pos base h <anchor 314 700> mark @TOP <anchor 314 0> mark @BOT <anchor 509 0> mark @OGO;
   pos base i <anchor 100 700> mark @TOP <anchor 100 0> mark @BOT <anchor 155 0> mark @OGO;
   pos base j <anchor 320 700> mark @TOP <anchor 320 0> mark @BOT <anchor 375 0> mark @OGO;
-  pos base k <anchor 232 700> mark @TOP <anchor 232 0> mark @BOT <anchor 435 0> mark @OGO;
+  pos base k <anchor 221 700> mark @TOP <anchor 221 0> mark @BOT <anchor 430 0> mark @OGO;
   pos base l <anchor 100 700> mark @TOP <anchor 100 0> mark @BOT <anchor 335 0> mark @OGO;
   pos base m <anchor 295 700> mark @TOP <anchor 295 0> mark @BOT <anchor 545 0> mark @OGO;
   pos base n <anchor 235 700> mark @TOP <anchor 235 0> mark @BOT <anchor 425 0> mark @OGO;

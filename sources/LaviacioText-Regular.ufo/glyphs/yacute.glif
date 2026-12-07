@@ -5,17 +5,16 @@
   <unicode hex="00DD"/>
   <outline>
     <contour>
-      <point x="144" y="700" type="line"/>
       <point x="45" y="700" type="line"/>
-      <point x="45" y="629" type="line"/>
-      <point x="190" y="278" type="line"/>
+      <point x="190" y="200" type="line"/>
       <point x="190" y="0" type="line"/>
       <point x="300" y="0" type="line"/>
-      <point x="300" y="278" type="line"/>
-      <point x="445" y="629" type="line"/>
+      <point x="300" y="200" type="line"/>
+      <point x="307" y="224" type="line"/>
       <point x="445" y="700" type="line"/>
-      <point x="346" y="700" type="line"/>
-      <point x="245" y="456" type="line"/>
+      <point x="321" y="700" type="line"/>
+      <point x="245" y="437" type="line"/>
+      <point x="169" y="700" type="line"/>
     </contour>
     <contour>
       <point x="243" y="915" type="line"/>
