@@ -43,3 +43,5 @@ This Font Software is licensed under the SIL Open Font License, Version 1.1. The
 ## Author
 
 Designed by Reig Productions.
+
+Contact: [reig.productions@outlook.com](mailto:reig.productions@outlook.com)
